@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSBonjourServices</key><array><string>_wayfaretrip._tcp</string></array>
+<key>NSLocalNetworkUsageDescription</key><string>Sync trips and documents directly with your paired iPhone on local Wi-Fi.</string>
+<key>CFBundleName</key><string>Wayfare</string>
+<key>CFBundleDisplayName</key><string>Wayfare</string>
+<key>CFBundleExecutable</key><string>Wayfare</string>
+<key>CFBundleIdentifier</key><string>app.wayfare.private.mac</string>
+<key>CFBundleIconFile</key><string>Wayfare.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.5.0</string>
+<key>CFBundleVersion</key><string>15</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.travel</string>
+<key>CFBundleURLTypes</key><array><dict>
+<key>CFBundleURLName</key><string>app.wayfare.private.mac.clip</string>
+<key>CFBundleURLSchemes</key><array><string>wayfare-personal</string></array>
+</dict></array>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSSupportsAutomaticGraphicsSwitching</key><true/>
+</dict></plist>

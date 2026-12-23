@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Save to Wayfare</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        width: 340px;
+        margin: 0;
+        padding: 20px;
+        font: 14px system-ui;
+        color: #17263b;
+      }
+      h1 {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 19px;
+        margin: 0 0 20px;
+      }
+      label {
+        font-weight: 600;
+      }
+      input,
+      textarea,
+      button,
+      a {
+        font: 400 14px system-ui;
+        padding: 10px;
+        border: 1px solid #dce3ee;
+        width: 100%;
+        border-radius: 9px;
+        margin: 6px 0 12px;
+        color: inherit;
+        outline-color: #ed5036;
+      }
+      button,
+      a {
+        display: block;
+        text-decoration: none;
+        text-align: center;
+        cursor: pointer;
+        font-weight: 600;
+        background: white;
+        margin: 9px 0 0;
+      }
+      a {
+        background: #d43e27;
+        color: white;
+        border: 0;
+      }
+      small {
+        line-height: 1.5;
+        color: #566075;
+      }
+      p {
+        margin: 8px 0;
+        color: #ab3923;
+      }
+    </style>
+  </head>
+  <body>
+    <h1><img width="30" src="icon.png" alt="" />Save to Wayfare</h1>
+    <label>Place or idea<input id="name" maxlength="200" /></label>
+    <label>Source<input id="url" maxlength="1200" type="url" /></label>
+    <label
+      >Selected text<textarea id="memo" maxlength="1800" rows="4"></textarea>
+    </label>
+    <small
+      >Review the text and link before sending them to your local planner. Omit
+      private paths and codes.</small
+    >
+    <p role="alert" id="message"></p>
+    <a href="wayfare-personal://clip" id="mac">Review in the Mac app</a>
+    <button id="send">Review in Chrome on this Mac</button>
+    <script src="popup.js"></script>
+  </body>
+</html>

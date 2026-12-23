@@ -1,0 +1,84 @@
+.way-pouch,
+.wallet-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-radius: 16px;
+  background: var(--surface);
+  padding: 16px;
+  border: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.way-pouch {
+  background: linear-gradient(150deg, var(--sky), var(--surface) 66%);
+}
+.wallet-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.wallet-heading span {
+  flex: 1;
+}
+.wallet-heading > svg {
+  color: var(--hot);
+  --icon: 26px;
+}
+.wallet-heading b,
+.wallet-heading strong {
+  font-size: 18px;
+}
+.wallet-card .row {
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+}
+.wallet-card > .row:first-child {
+  line-height: 1.7;
+}
+.wallet-card > .row:last-child {
+  padding-top: 9px;
+  border-top: 1px dashed var(--line);
+  flex-wrap: wrap;
+}
+.wallet-card code {
+  font-size: 15px;
+  letter-spacing: 1px;
+  user-select: all;
+}
+.wallet-card small,
+.wallet-card b {
+  display: block;
+}
+.carry {
+  padding: 9px 10px;
+  border-radius: 10px;
+  color: var(--hot);
+  background: var(--tint);
+}
+.wallet-card button:first-child span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1210px) {
+  .carry span {
+    display: none;
+  }
+}
+@media (max-width: 950px) {
+  .carry {
+    display: none;
+  }
+}
+@media (min-width: 801px) and (max-height: 820px) {
+  .workspace nav button {
+    min-height: 49px;
+    padding-block: 4px;
+    gap: 2px;
+    --icon: 20px;
+  }
+  .workspace nav {
+    gap: 3px;
+    padding-top: 10px;
+  }
+}

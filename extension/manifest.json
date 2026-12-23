@@ -1,0 +1,15 @@
+{
+  "name": "Save to Wayfare",
+  "version": "1.2.0",
+  "manifest_version": 3,
+  "description": "Review a selected place or link in your local Wayfare planner.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Save to Wayfare",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "192": "icon.png"
+  }
+}

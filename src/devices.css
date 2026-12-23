@@ -1,0 +1,128 @@
+.devices {
+  display: grid;
+  gap: 12px;
+  padding: 17px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.devices .deviceHead,
+.devices .deviceLine,
+.devices summary,
+.devices .deviceCheck {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+}
+.devices .deviceHead {
+  cursor: default;
+  font-size: 17px;
+}
+.devices .deviceHead > svg {
+  background: #ffebe6;
+  color: #c54025;
+  padding: 10px;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+}
+.devices small {
+  display: block;
+  line-height: 1.5;
+  font-weight: 400;
+  font-size: 13px;
+}
+.devices .deviceLine,
+.devices summary {
+  border-top: 1px solid var(--line);
+  padding: 12px 0 2px;
+  min-height: 44px;
+  border-radius: 0;
+}
+.devices span,
+.devices select {
+  margin-left: auto;
+  color: #c74528;
+  font-size: 13px;
+  width: auto;
+  max-width: 51%;
+}
+.devices p {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+}
+.devices .row {
+  flex-wrap: wrap;
+}
+.devices .deviceCode input {
+  font: 14px monospace;
+  user-select: all;
+}
+.devices input[hidden] {
+  display: none;
+}
+.devices details[open] > * {
+  margin-bottom: 12px;
+}
+.devices input[type="checkbox"] {
+  width: 20px;
+  flex: none;
+}
+@media (max-width: 700px) {
+  .app input:not([type="checkbox"]),
+  .app textarea,
+  .app select,
+  dialog input,
+  dialog textarea,
+  dialog select {
+    font-size: 16px;
+  }
+  .devices .deviceLine {
+    flex-wrap: wrap;
+  }
+  .devices .deviceLine select {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 365px) and (max-width: 800px) {
+  .app header .iosSync {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 465px) {
+  .app header:has(.iosSync) {
+    gap: 6px;
+    padding-inline: 9px;
+  }
+  .app header:has(.iosSync) .sharebtn {
+    font-size: 0;
+    gap: 0;
+    min-width: 38px;
+    padding: 9px;
+    justify-content: center;
+  }
+  .app header:has(.iosSync) .sharebtn svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+@media (max-width: 385px) {
+  .app header:has(.iosSync) .people {
+    display: none;
+  }
+}

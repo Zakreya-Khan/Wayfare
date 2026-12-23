@@ -1,0 +1,132 @@
+.homeWelcome {
+  position: fixed;
+  inset: 0;
+  overflow: auto;
+  background: linear-gradient(160deg, #fff7ed, #f7f9fb 70%);
+  color: #15263b;
+  padding: max(32px, env(safe-area-inset-top)) 24px
+    max(32px, env(safe-area-inset-bottom));
+  display: flex;
+}
+.homeWelcome section {
+  width: 100%;
+  max-width: 425px;
+  margin: auto;
+  display: grid;
+  gap: 28px;
+}
+.homeBrand,
+.homeWelcome footer,
+.homeSteps > div,
+.homeScan {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.homeBrand {
+  font: 800 24px var(--font);
+  letter-spacing: -1px;
+}
+.homeBrand img {
+  width: 45px;
+  border-radius: 13px;
+}
+.homeText small {
+  font-weight: 800;
+  color: #b53d25;
+  letter-spacing: 1.6px;
+  font-size: 11px;
+}
+.homeText h1 {
+  font: 800 clamp(32px, 9vw, 42px)/1.09 var(--font);
+  letter-spacing: -1.7px;
+  margin: 9px 0 14px;
+}
+.homeText p {
+  color: #536074;
+  font-size: 16px;
+}
+.homeSteps {
+  padding: 20px;
+  background: white;
+  border: 1px solid #e9e8e3;
+  border-radius: 22px;
+  box-shadow: 0 8px 25px #23314a0b;
+  display: grid;
+  gap: 18px;
+}
+.homeSteps > div {
+  align-items: flex-start;
+}
+.homeSteps b {
+  display: block;
+  font-size: 16px;
+  color: #192c44;
+  margin-bottom: 2px;
+}
+.homeSteps p {
+  color: #505d6b;
+}
+.homeSteps svg {
+  color: #cf462c;
+  margin-top: 2px;
+  --icon: 23px;
+}
+.homeWelcome footer {
+  gap: 7px;
+  color: #536074;
+  font-size: 13px;
+}
+.homePair {
+  display: grid;
+  gap: 10px;
+}
+.homePair input,
+.homeMac input {
+  font:
+    600 17px ui-monospace,
+    monospace;
+  padding: 13px;
+  width: 100%;
+  letter-spacing: 0.2px;
+}
+.homeSteps input {
+  background: #fafafa;
+  color: #13243a;
+}
+.homePair button {
+  min-height: 48px;
+}
+.homeScan img {
+  width: 124px;
+  height: 124px;
+  border-radius: 10px;
+}
+.homeScan p,
+.homeMac p,
+.homeMac small {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.homeMac .homeScan {
+  margin-top: 8px;
+  gap: 10px;
+}
+.homeMac summary {
+  margin-bottom: 10px;
+}
+.homeMac .primary {
+  justify-content: center;
+}
+@media (max-height: 690px) {
+  .homeWelcome section {
+    gap: 16px;
+  }
+  .homeSteps {
+    gap: 12px;
+    padding: 16px;
+  }
+  .homeWelcome {
+    padding-block: 24px;
+  }
+}

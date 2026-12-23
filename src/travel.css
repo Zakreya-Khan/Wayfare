@@ -1,0 +1,166 @@
+.daybook {
+  margin-bottom: 16px;
+}
+.ticket {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid var(--line);
+  padding: 17px;
+  border-radius: 16px;
+  background: var(--surface);
+  display: flex;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 3px 9px #1a2b4310;
+  overflow-wrap: anywhere;
+  font-weight: 550;
+}
+body .ticket:hover {
+  border-color: #a1b8f2;
+  color: var(--ink);
+  box-shadow: 0 4px 12px #22387216;
+}
+.ticket.boarding {
+  background: linear-gradient(165deg, var(--sky), var(--surface) 60%);
+}
+.ticket small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 480;
+}
+.tname {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 15px;
+  font-weight: 760;
+}
+.tname svg {
+  color: var(--hot);
+  --icon: 20px;
+}
+.boarding .tname svg,
+.airpath svg {
+  color: #4663cc;
+}
+.ticket .tag {
+  border-radius: 7px;
+  background: var(--ground);
+  border: 1px solid var(--line);
+  padding: 5px 9px;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+.airline {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  align-items: center;
+  gap: 8px;
+  margin: 3px 0 2px;
+}
+.iata {
+  display: grid;
+  gap: 2px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.iata strong {
+  font: 800 32px/1.1 var(--font);
+  letter-spacing: -1.2px;
+}
+.alignR {
+  text-align: right;
+}
+.airpath {
+  text-align: center;
+  display: grid;
+  gap: 4px;
+}
+.airpath div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.airpath div:before,
+.airpath div:after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px dashed #9aaad7;
+}
+.airpath svg {
+  transform: rotate(45deg);
+  --icon: 19px;
+}
+.ticket .tfoot {
+  padding-top: 11px;
+  border-top: 1px dashed var(--line);
+  gap: 6px;
+}
+.tfoot span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 730;
+  font-size: 13px;
+}
+.riskList button {
+  border: 1px solid #ffe3a8;
+  text-align: left;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+.riskList .warning span {
+  flex: 1;
+}
+.docread {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.report {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 13px;
+  border-radius: 12px;
+  background: var(--ground);
+  border: 1px solid var(--line);
+}
+.report p {
+  white-space: pre-wrap;
+}
+.report small {
+  overflow-wrap: anywhere;
+}
+.stack .stuck {
+  position: sticky;
+  bottom: -12px;
+  z-index: 3;
+}
+@media (max-width: 600px) {
+  .ticket {
+    padding: 14px;
+  }
+  .ticket .tname {
+    font-size: 13px;
+  }
+  .iata strong {
+    font-size: 27px;
+  }
+  .ticket .tag,
+  .ticket small {
+    font-size: 11px;
+  }
+  .iata {
+    font-size: 13px;
+  }
+  .airline {
+    gap: 6px;
+  }
+  .ticket .tname svg {
+    --icon: 17px;
+  }
+  .ticket .tfoot span {
+    font-size: 12px;
+  }
+}
